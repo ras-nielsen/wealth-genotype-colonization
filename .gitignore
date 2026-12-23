@@ -1,0 +1,8 @@
+# results/ is published (stored outputs behind every table and figure) except run logs and regenerated data
+results/logs/
+results/run_log.txt
+results/data/
+results/checks/ee_locks/
+__pycache__/
+*.pyc
+.DS_Store

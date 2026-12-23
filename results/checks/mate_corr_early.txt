@@ -1,0 +1,3 @@
+# rule  Corr(mates' wealth) at generations 0..7 after the merger, mean over 5 replicates
+rank 0.886 0.902 0.904 0.902 0.898 0.910 0.897 0.900
+noisy 0.641 0.814 0.855 0.871 0.878 0.885 0.888 0.892

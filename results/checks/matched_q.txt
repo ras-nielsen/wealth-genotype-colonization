@@ -1,0 +1,26 @@
+q = mean_matched (w1-wbar)(w2-wbar)/Var(w); pear = Pearson corr of sorted pools; mean +- s.e. over independent draws; b = (1 + rho q)/2 at rho = 0.9
+N= 1000 gauss      n=800: q=0.993841+-0.000122 N(1-q)=6.16+-0.12 | pear=0.996813 N(1-pear)=3.19+-0.05 | b=(1+rho q)/2=0.94723
+N= 1000 eq_rho0.9  n=800: q=0.993730+-0.000131 N(1-q)=6.27+-0.13 | pear=0.996840 N(1-pear)=3.16+-0.06 | b=(1+rho q)/2=0.94718
+N= 2000 gauss      n=800: q=0.996854+-0.000066 N(1-q)=6.29+-0.13 | pear=0.998341 N(1-pear)=3.32+-0.05 | b=(1+rho q)/2=0.94858
+N= 2000 eq_rho0.9  n=800: q=0.996549+-0.000070 N(1-q)=6.90+-0.14 | pear=0.998181 N(1-pear)=3.64+-0.07 | b=(1+rho q)/2=0.94845
+N=10000 gauss      n=800: q=0.999337+-0.000011 N(1-q)=6.63+-0.11 | pear=0.999633 N(1-pear)=3.67+-0.06 | b=(1+rho q)/2=0.94970
+N=10000 eq_rho0.9  n=800: q=0.999181+-0.000014 N(1-q)=8.19+-0.14 | pear=0.999507 N(1-pear)=4.93+-0.08 | b=(1+rho q)/2=0.94963
+
+AR(1) fit, N=2000 rho=0.9 L=200, 3000 recorded gens per seed (after 200 burn-in)
+seed 704: b_hat(cov)=0.94830  b_hat(corr)=0.94804
+seed 700: b_hat(cov)=0.94784  b_hat(corr)=0.94738
+seed 702: b_hat(cov)=0.94793  b_hat(corr)=0.94754
+seed 703: b_hat(cov)=0.94783  b_hat(corr)=0.94733
+seed 701: b_hat(cov)=0.94814  b_hat(corr)=0.94769
+seed 705: b_hat(cov)=0.94947  b_hat(corr)=0.94889
+seed 706: b_hat(cov)=0.94915  b_hat(corr)=0.94879
+seed 707: b_hat(cov)=0.94912  b_hat(corr)=0.94894
+mean b_hat(cov) = 0.94847 +- 0.00024; b_hat(corr) = 0.94808 +- 0.00025
+prediction (1+rho q)/2 = 0.94845; times (1-1/N) = 0.94797; lambda = 0.95000
+
+Effect on the floor (rho=0.9, Ne=N): relatives term T = lambda/(Ne(1-b^2)) vs lambda/(Ne(1-lambda^2))
+  variant A: floor = 1/N + T;  variant B: floor = [(1-lambda^2)/N + lambda/Ne]/(1-b^2)
+N= 2000 b=(1+rho q)/2            b=0.94845: relatives term lowered 2.94%; floor lowered 2.66% (A), 2.94% (B); N*floor 10.74 -> 10.46 (A)
+N= 2000 b=(1+rho q)/2*(1-1/N)    b=0.94797: relatives term lowered 3.80%; floor lowered 3.44% (A), 3.80% (B); N*floor 10.74 -> 10.37 (A)
+N=10000 b=(1+rho q)/2            b=0.94963: relatives term lowered 0.71%; floor lowered 0.65% (A), 0.71% (B); N*floor 10.74 -> 10.67 (A)
+N=10000 b=(1+rho q)/2*(1-1/N)    b=0.94954: relatives term lowered 0.90%; floor lowered 0.81% (A), 0.90% (B); N*floor 10.74 -> 10.66 (A)

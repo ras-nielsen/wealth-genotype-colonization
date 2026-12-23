@@ -1,0 +1,68 @@
+rho=0 Vn=2 seed=904 Ne_het=1903.3 Ne_dp=2003.0
+rho=0 Vn=2 seed=900 Ne_het=1979.1 Ne_dp=2002.8
+rho=0 Vn=2 seed=901 Ne_het=1916.3 Ne_dp=2001.3
+rho=0 Vn=2 seed=902 Ne_het=2114.8 Ne_dp=2002.2
+rho=0 Vn=2 seed=903 Ne_het=1903.0 Ne_dp=1998.5
+rho=0 Vn=2 seed=906 Ne_het=1978.8 Ne_dp=1999.5
+rho=0 Vn=2 seed=909 Ne_het=2093.2 Ne_dp=2004.2
+rho=0 Vn=2 seed=905 Ne_het=1862.5 Ne_dp=1998.9
+rho=0 Vn=2 seed=908 Ne_het=1985.0 Ne_dp=2001.6
+rho=0 Vn=2 seed=907 Ne_het=1950.5 Ne_dp=2004.6
+rho=0 Vn=4 seed=900 Ne_het=1227.5 Ne_dp=1333.7
+rho=0 Vn=4 seed=904 Ne_het=1348.8 Ne_dp=1334.8
+rho=0 Vn=4 seed=903 Ne_het=1321.8 Ne_dp=1333.1
+rho=0 Vn=4 seed=901 Ne_het=1366.6 Ne_dp=1337.8
+rho=0 Vn=4 seed=902 Ne_het=1349.3 Ne_dp=1331.7
+rho=0 Vn=4 seed=908 Ne_het=1431.8 Ne_dp=1331.0
+rho=0 Vn=4 seed=906 Ne_het=1342.4 Ne_dp=1332.3
+rho=0 Vn=4 seed=905 Ne_het=1335.8 Ne_dp=1332.8
+rho=0 Vn=4 seed=909 Ne_het=1327.4 Ne_dp=1332.5
+rho=0 Vn=4 seed=907 Ne_het=1287.3 Ne_dp=1331.9
+rho=0 Vn=6 seed=901 Ne_het=995.4 Ne_dp=998.8
+rho=0 Vn=6 seed=900 Ne_het=1054.0 Ne_dp=997.1
+rho=0 Vn=6 seed=902 Ne_het=979.7 Ne_dp=1000.7
+rho=0 Vn=6 seed=903 Ne_het=1025.4 Ne_dp=999.4
+rho=0 Vn=6 seed=904 Ne_het=1049.4 Ne_dp=1002.0
+rho=0 Vn=6 seed=905 Ne_het=1032.4 Ne_dp=1001.4
+rho=0 Vn=6 seed=907 Ne_het=1043.6 Ne_dp=1001.9
+rho=0 Vn=6 seed=906 Ne_het=996.8 Ne_dp=999.4
+rho=0 Vn=6 seed=908 Ne_het=987.0 Ne_dp=1002.0
+rho=0 Vn=6 seed=909 Ne_het=963.1 Ne_dp=998.9
+rho=0.9 Vn=2 seed=901 Ne_het=2166.5 Ne_dp=1987.6
+rho=0.9 Vn=2 seed=900 Ne_het=1937.0 Ne_dp=1987.1
+rho=0.9 Vn=2 seed=903 Ne_het=2004.0 Ne_dp=1989.2
+rho=0.9 Vn=2 seed=902 Ne_het=1961.4 Ne_dp=1991.2
+rho=0.9 Vn=2 seed=904 Ne_het=2068.5 Ne_dp=1990.3
+rho=0.9 Vn=2 seed=905 Ne_het=2016.1 Ne_dp=1990.2
+rho=0.9 Vn=2 seed=906 Ne_het=1952.0 Ne_dp=1989.5
+rho=0.9 Vn=2 seed=907 Ne_het=1917.3 Ne_dp=1990.8
+rho=0.9 Vn=2 seed=908 Ne_het=1995.2 Ne_dp=1989.4
+rho=0.9 Vn=2 seed=909 Ne_het=2052.1 Ne_dp=1994.2
+rho=0.9 Vn=4 seed=900 Ne_het=1371.2 Ne_dp=1317.6
+rho=0.9 Vn=4 seed=901 Ne_het=1321.5 Ne_dp=1312.9
+rho=0.9 Vn=4 seed=902 Ne_het=1310.8 Ne_dp=1310.1
+rho=0.9 Vn=4 seed=904 Ne_het=1442.9 Ne_dp=1315.6
+rho=0.9 Vn=4 seed=903 Ne_het=1321.2 Ne_dp=1317.8
+rho=0.9 Vn=4 seed=905 Ne_het=1327.6 Ne_dp=1312.7
+rho=0.9 Vn=4 seed=906 Ne_het=1328.8 Ne_dp=1315.4
+rho=0.9 Vn=4 seed=907 Ne_het=1284.0 Ne_dp=1313.5
+rho=0.9 Vn=4 seed=908 Ne_het=1272.2 Ne_dp=1315.3
+rho=0.9 Vn=4 seed=909 Ne_het=1287.2 Ne_dp=1317.7
+rho=0.9 Vn=6 seed=901 Ne_het=942.0 Ne_dp=982.3
+rho=0.9 Vn=6 seed=900 Ne_het=935.4 Ne_dp=979.3
+rho=0.9 Vn=6 seed=902 Ne_het=971.9 Ne_dp=981.8
+rho=0.9 Vn=6 seed=903 Ne_het=1005.8 Ne_dp=978.2
+rho=0.9 Vn=6 seed=904 Ne_het=926.4 Ne_dp=980.0
+rho=0.9 Vn=6 seed=905 Ne_het=916.2 Ne_dp=976.2
+rho=0.9 Vn=6 seed=906 Ne_het=972.6 Ne_dp=977.0
+rho=0.9 Vn=6 seed=907 Ne_het=983.2 Ne_dp=979.9
+rho=0.9 Vn=6 seed=908 Ne_het=1021.9 Ne_dp=978.8
+rho=0.9 Vn=6 seed=909 Ne_het=973.3 Ne_dp=977.8
+
+rho Vn  Wright 4N/(2+Vn)  Ne_het (mean +- se)  ratio   Ne_dp (mean +- se)  ratio
+0.0  2   2000   1969 +- 26   0.984   2002 +- 1   1.001
+0.0  4   1333   1334 +- 17   1.000   1333 +- 1   1.000
+0.0  6   1000   1013 +- 10   1.013   1000 +- 1   1.000
+0.9  2   2000   2007 +- 23   1.004   1990 +- 1   0.995
+0.9  4   1333   1327 +- 16   0.995   1315 +- 1   0.986
+0.9  6   1000   965 +- 11   0.965   979 +- 1   0.979

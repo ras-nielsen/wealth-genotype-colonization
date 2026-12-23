@@ -1,0 +1,104 @@
+# fig3_longrun summary. Per (s, pairing): values are means over replicates +- standard error over
+# replicates of each replicate's time average over the stated generation window (gen sampled every 10).
+# NR2 = N x mean over markers of the squared wealth-genotype correlation (Fig. selection dotted line = sqrt(NR2/N)).
+# fig3_pub: Fig. selection value (selection_markers.py, 20 runs, L = 300 panel, gens 250-400) +- s.e.; Ne_het_pub likewise.
+# ped = pedigree kinship (infinitely many markers, founders unrelated); f3 = Fig. selection marker panel (L=300);
+# tr = trajectory panel (2000 markers re-seeded every 400 gens); Ne = 1/(2 x mean per-generation loss of
+# heterozygosity) from the pedigree over the window; z = (ped 1000-4000 - fig3_pub)/sqrt(se1^2+se2^2).
+
+s=0 mixture reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 10.70 +- 0.11   Ne_het_pub(150-400) = 11329
+  this run, f3 panel NR2(250-400) = 10.81 +- 0.08
+  ped NR2: 250-400 = 10.73 +- 0.04;  1000-4000 = 10.68 +- 0.03;  1000-2500 = 10.68 +- 0.03;  2500-4000 = 10.68 +- 0.07
+    per replicate 250-400: 10.7 10.6 10.8 10.8;  1000-4000: 10.6 10.7 10.8 10.7
+  trajectory-panel NR2(1000-4000) = 10.27 +- 0.04
+  Ne_het (L = 300 panel, 150-400) = 11410 +- 1226;  Ne_ped: 150-400 = 9987 +- 5;  1000-4000 = 9987 +- 2
+  z(ped 1000-4000 vs fig3_pub) = -0.16
+  end point 1000: fresh-panel NR2 = 11.27 +- 0.55; ped(ref. seeding) = 11.28 +- 0.60; ped(full) = 11.28 +- 0.60
+  end point 2000: fresh-panel NR2 = 10.45 +- 0.23; ped(ref. seeding) = 10.45 +- 0.24; ped(full) = 10.45 +- 0.24
+  end point 3000: fresh-panel NR2 = 10.67 +- 0.26; ped(ref. seeding) = 10.75 +- 0.24; ped(full) = 10.75 +- 0.24
+  end point 4000: fresh-panel NR2 = 10.74 +- 0.46; ped(ref. seeding) = 10.73 +- 0.39; ped(full) = 10.73 +- 0.39
+s=0.02 mixture reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 13.90 +- 0.54   Ne_het_pub(150-400) = 7603
+  this run, f3 panel NR2(250-400) = 13.80 +- 0.52
+  ped NR2: 250-400 = 13.67 +- 0.46;  1000-4000 = 14.18 +- 0.63;  1000-2500 = 14.53 +- 0.87;  2500-4000 = 13.83 +- 0.39
+    per replicate 250-400: 13.7 14.5 14.0 12.4;  1000-4000: 12.8 15.8 14.3 13.8
+  trajectory-panel NR2(1000-4000) = 13.44 +- 0.56
+  Ne_het (L = 300 panel, 150-400) = 7552 +- 1318;  Ne_ped: 150-400 = 7580 +- 198;  1000-4000 = 7700 +- 201
+  z(ped 1000-4000 vs fig3_pub) = 0.34
+  end point 1000: fresh-panel NR2 = 13.84 +- 0.62; ped(ref. seeding) = 13.83 +- 0.63; ped(full) = 13.83 +- 0.63
+  end point 2000: fresh-panel NR2 = 12.92 +- 1.15; ped(ref. seeding) = 12.94 +- 1.20; ped(full) = 12.94 +- 1.20
+  end point 3000: fresh-panel NR2 = 14.04 +- 1.12; ped(ref. seeding) = 14.13 +- 1.16; ped(full) = 14.13 +- 1.16
+  end point 4000: fresh-panel NR2 = 13.34 +- 1.08; ped(ref. seeding) = 13.39 +- 0.99; ped(full) = 13.39 +- 0.99
+s=0.05 mixture reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 96.98 +- 7.38   Ne_het_pub(150-400) = 265
+  this run, f3 panel NR2(250-400) = 142.53 +- 9.13
+  ped NR2: 250-400 = 184.39 +- 16.17;  1000-4000 = 116.83 +- 5.02;  1000-2500 = 111.91 +- 8.13;  2500-4000 = 121.69 +- 10.27
+    per replicate 250-400: 175.0 164.5 165.6 232.4;  1000-4000: 107.3 112.1 130.6 117.2
+  trajectory-panel NR2(1000-4000) = 93.23 +- 2.40
+  Ne_het (L = 300 panel, 150-400) = 148 +- 13;  Ne_ped: 150-400 = 135 +- 12;  1000-4000 = 195 +- 11
+  z(ped 1000-4000 vs fig3_pub) = 2.22
+  end point 1000: fresh-panel NR2 = 113.42 +- 30.27; ped(ref. seeding) = 133.05 +- 38.18; ped(full) = 132.25 +- 38.20
+  end point 2000: fresh-panel NR2 = 85.83 +- 18.16; ped(ref. seeding) = 102.75 +- 24.26; ped(full) = 101.85 +- 23.64
+  end point 3000: fresh-panel NR2 = 86.93 +- 24.45; ped(ref. seeding) = 132.38 +- 57.25; ped(full) = 129.66 +- 55.19
+  end point 4000: fresh-panel NR2 = 89.95 +- 15.17; ped(ref. seeding) = 113.48 +- 17.97; ped(full) = 111.08 +- 17.63
+s=0.1 mixture reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 96.80 +- 3.61   Ne_het_pub(150-400) = 95
+  this run, f3 panel NR2(250-400) = 88.40 +- 12.10
+  ped NR2: 250-400 = 128.17 +- 10.73;  1000-4000 = 155.83 +- 6.03;  1000-2500 = 149.20 +- 6.51;  2500-4000 = 162.55 +- 9.32
+    per replicate 250-400: 160.3 117.0 119.5 115.9;  1000-4000: 167.5 161.9 139.6 154.3
+  trajectory-panel NR2(1000-4000) = 106.85 +- 3.71
+  Ne_het (L = 300 panel, 150-400) = 97 +- 6;  Ne_ped: 150-400 = 99 +- 6;  1000-4000 = 85 +- 4
+  z(ped 1000-4000 vs fig3_pub) = 8.40
+  end point 1000: fresh-panel NR2 = 94.37 +- 11.10; ped(ref. seeding) = 176.00 +- 27.57; ped(full) = 176.00 +- 27.57
+  end point 2000: fresh-panel NR2 = 89.77 +- 24.97; ped(ref. seeding) = 147.06 +- 38.15; ped(full) = 147.06 +- 38.15
+  end point 3000: fresh-panel NR2 = 101.34 +- 9.72; ped(ref. seeding) = 154.48 +- 10.28; ped(full) = 154.48 +- 10.28
+  end point 4000: fresh-panel NR2 = 129.45 +- 24.46; ped(ref. seeding) = 197.22 +- 46.46; ped(full) = 197.22 +- 46.46
+s=0 noisy reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 10.71 +- 0.10   Ne_het_pub(150-400) = 10538
+  this run, f3 panel NR2(250-400) = 10.32 +- 0.14
+  ped NR2: 250-400 = 10.64 +- 0.07;  1000-4000 = 10.67 +- 0.03;  1000-2500 = 10.71 +- 0.04;  2500-4000 = 10.64 +- 0.03
+    per replicate 250-400: 10.6 10.5 10.7 10.8;  1000-4000: 10.6 10.8 10.7 10.7
+  trajectory-panel NR2(1000-4000) = 10.27 +- 0.04
+  Ne_het (L = 300 panel, 150-400) = 9427 +- 1043;  Ne_ped: 150-400 = 9981 +- 4;  1000-4000 = 9991 +- 3
+  z(ped 1000-4000 vs fig3_pub) = -0.34
+  end point 1000: fresh-panel NR2 = 10.45 +- 0.14; ped(ref. seeding) = 10.50 +- 0.11; ped(full) = 10.50 +- 0.11
+  end point 2000: fresh-panel NR2 = 10.84 +- 0.23; ped(ref. seeding) = 10.82 +- 0.23; ped(full) = 10.82 +- 0.23
+  end point 3000: fresh-panel NR2 = 11.04 +- 0.46; ped(ref. seeding) = 11.03 +- 0.41; ped(full) = 11.03 +- 0.41
+  end point 4000: fresh-panel NR2 = 10.89 +- 0.11; ped(ref. seeding) = 10.80 +- 0.12; ped(full) = 10.80 +- 0.12
+s=0.02 noisy reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 11.15 +- 0.10   Ne_het_pub(150-400) = 9568
+  this run, f3 panel NR2(250-400) = 10.98 +- 0.13
+  ped NR2: 250-400 = 11.03 +- 0.15;  1000-4000 = 10.96 +- 0.03;  1000-2500 = 10.97 +- 0.05;  2500-4000 = 10.95 +- 0.04
+    per replicate 250-400: 11.3 11.2 11.1 10.6;  1000-4000: 10.9 11.0 11.0 11.0
+  trajectory-panel NR2(1000-4000) = 10.55 +- 0.03
+  Ne_het (L = 300 panel, 150-400) = 7957 +- 728;  Ne_ped: 150-400 = 8577 +- 43;  1000-4000 = 8605 +- 9
+  z(ped 1000-4000 vs fig3_pub) = -1.82
+  end point 1000: fresh-panel NR2 = 10.51 +- 0.22; ped(ref. seeding) = 10.55 +- 0.21; ped(full) = 10.55 +- 0.21
+  end point 2000: fresh-panel NR2 = 11.05 +- 0.42; ped(ref. seeding) = 11.13 +- 0.40; ped(full) = 11.13 +- 0.40
+  end point 3000: fresh-panel NR2 = 11.26 +- 0.15; ped(ref. seeding) = 11.30 +- 0.14; ped(full) = 11.30 +- 0.14
+  end point 4000: fresh-panel NR2 = 10.60 +- 0.16; ped(ref. seeding) = 10.63 +- 0.14; ped(full) = 10.63 +- 0.14
+s=0.05 noisy reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 13.18 +- 0.18   Ne_het_pub(150-400) = 4333
+  this run, f3 panel NR2(250-400) = 13.17 +- 0.35
+  ped NR2: 250-400 = 12.99 +- 0.24;  1000-4000 = 13.07 +- 0.07;  1000-2500 = 13.23 +- 0.06;  2500-4000 = 12.91 +- 0.18
+    per replicate 250-400: 13.6 13.0 12.5 12.8;  1000-4000: 13.1 13.0 13.3 12.9
+  trajectory-panel NR2(1000-4000) = 12.50 +- 0.07
+  Ne_het (L = 300 panel, 150-400) = 4326 +- 111;  Ne_ped: 150-400 = 4436 +- 33;  1000-4000 = 4450 +- 27
+  z(ped 1000-4000 vs fig3_pub) = -0.56
+  end point 1000: fresh-panel NR2 = 13.42 +- 0.67; ped(ref. seeding) = 13.50 +- 0.71; ped(full) = 13.50 +- 0.71
+  end point 2000: fresh-panel NR2 = 13.67 +- 0.16; ped(ref. seeding) = 13.72 +- 0.20; ped(full) = 13.72 +- 0.20
+  end point 3000: fresh-panel NR2 = 13.85 +- 0.46; ped(ref. seeding) = 13.84 +- 0.45; ped(full) = 13.84 +- 0.45
+  end point 4000: fresh-panel NR2 = 12.90 +- 0.65; ped(ref. seeding) = 12.95 +- 0.65; ped(full) = 12.95 +- 0.65
+s=0.1 noisy reps=4 gmax=4000
+  fig3_pub NR2(250-400) = 18.16 +- 0.37   Ne_het_pub(150-400) = 1392
+  this run, f3 panel NR2(250-400) = 20.13 +- 0.60
+  ped NR2: 250-400 = 20.13 +- 0.30;  1000-4000 = 19.10 +- 0.29;  1000-2500 = 18.97 +- 0.60;  2500-4000 = 19.24 +- 0.43
+    per replicate 250-400: 19.7 21.0 19.8 20.0;  1000-4000: 19.8 18.4 19.3 18.9
+  trajectory-panel NR2(1000-4000) = 18.16 +- 0.28
+  Ne_het (L = 300 panel, 150-400) = 1364 +- 87;  Ne_ped: 150-400 = 1300 +- 43;  1000-4000 = 1272 +- 26
+  z(ped 1000-4000 vs fig3_pub) = 2.02
+  end point 1000: fresh-panel NR2 = 17.09 +- 2.49; ped(ref. seeding) = 17.52 +- 2.72; ped(full) = 17.52 +- 2.72
+  end point 2000: fresh-panel NR2 = 19.35 +- 2.39; ped(ref. seeding) = 19.62 +- 2.41; ped(full) = 19.62 +- 2.41
+  end point 3000: fresh-panel NR2 = 19.90 +- 1.25; ped(ref. seeding) = 20.19 +- 1.20; ped(full) = 20.19 +- 1.20
+  end point 4000: fresh-panel NR2 = 18.12 +- 1.73; ped(ref. seeding) = 18.61 +- 1.75; ped(full) = 18.61 +- 1.75

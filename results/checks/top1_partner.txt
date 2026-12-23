@@ -1,0 +1,3 @@
+# N rule P(partner in top 1% | self in top 1%), rho = 0.9, pairings pooled over 400000/N draws, seed 1
+10000 rank 0.8325
+10000 noisy 0.5295

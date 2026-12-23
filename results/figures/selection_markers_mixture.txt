@@ -1,0 +1,108 @@
+Wealth-dependent fertility and the wealth-genotype association (Fig. selection, Sec. 2.4, App. D).
+
+Model: newsims.step (V_n = 2 at s = 0; pair weights max(0.05, 1 + s (m^w - mean)/sd)).
+Colonist elite f = 0.1 with w = pi = 1, residents w = pi = 0, F_ST,0 = 0.01 at all L = 300 markers
+(newsims.init_markers), N = 10^4, rho = 0.9, shock sd sqrt(f(1-f)(1-rho)/2), T = 400 generations,
+s in {0, 0.02, 0.05, 0.1}, 20 seeds per s. Pairing (env PAIRING): "mixture" (the model of the paper:
+a fraction rho of pairs matched on wealth rank, the rest at random) or "noisy" (newsims.pair_noisy).
+Per generation: mean and SD of colonist ancestry pi, Corr(w, pi), mean over markers of Corr(w, g)^2.
+Long-run level: mean of Corr(w, g)^2 over generations 250-400.
+N_e: least-squares fit through the origin of log(H_t/H_150) = (t-150) log(1 - 1/(2 N_e)), t = 150..400,
+H_t = mean over markers of 2p(1-p).
+Run:  PAIRING=mixture python selection_markers.py ; PAIRING=noisy python selection_markers.py ;
+      python selection_markers.py --plot   (figure from both saved runs)
+Outputs (RESULTS_DIR, default .): selection_markers_<pairing>.txt / _runs.npz, fig_selection_fertility.pdf
+
+PAIRING = mixture
+per run: s seed Ne_het  N*E[R2] (gens 250-400)
+s=0.1 seed=0 Ne_het=91 N*E[R2]=103.39
+s=0.02 seed=0 Ne_het=11008 N*E[R2]=12.77
+s=0 seed=0 Ne_het=17940 N*E[R2]=11.38
+s=0.05 seed=0 Ne_het=213 N*E[R2]=90.15
+s=0 seed=1 Ne_het=11799 N*E[R2]=11.05
+s=0.02 seed=1 Ne_het=7123 N*E[R2]=16.28
+s=0.1 seed=1 Ne_het=76 N*E[R2]=86.39
+s=0 seed=2 Ne_het=10238 N*E[R2]=9.45
+s=0.05 seed=1 Ne_het=175 N*E[R2]=166.86
+s=0.02 seed=2 Ne_het=12312 N*E[R2]=11.90
+s=0.1 seed=2 Ne_het=55 N*E[R2]=97.63
+s=0.05 seed=2 Ne_het=264 N*E[R2]=62.90
+s=0 seed=3 Ne_het=12643 N*E[R2]=10.81
+s=0.02 seed=3 Ne_het=5688 N*E[R2]=17.46
+s=0.05 seed=3 Ne_het=101 N*E[R2]=110.03
+s=0.1 seed=3 Ne_het=115 N*E[R2]=105.80
+s=0 seed=4 Ne_het=8964 N*E[R2]=10.44
+s=0.1 seed=4 Ne_het=109 N*E[R2]=92.79
+s=0.02 seed=4 Ne_het=6208 N*E[R2]=12.77
+s=0.05 seed=4 Ne_het=262 N*E[R2]=79.54
+s=0 seed=5 Ne_het=10281 N*E[R2]=10.65
+s=0.1 seed=5 Ne_het=95 N*E[R2]=111.62
+s=0.02 seed=5 Ne_het=5754 N*E[R2]=13.39
+s=0.05 seed=5 Ne_het=165 N*E[R2]=145.61
+s=0 seed=6 Ne_het=11877 N*E[R2]=10.62
+s=0.02 seed=6 Ne_het=10261 N*E[R2]=12.61
+s=0.1 seed=6 Ne_het=113 N*E[R2]=85.99
+s=0.05 seed=6 Ne_het=433 N*E[R2]=67.84
+s=0 seed=7 Ne_het=8838 N*E[R2]=10.61
+s=0.02 seed=7 Ne_het=7958 N*E[R2]=12.40
+s=0.05 seed=7 Ne_het=254 N*E[R2]=65.32
+s=0.1 seed=7 Ne_het=69 N*E[R2]=99.99
+s=0 seed=8 Ne_het=7962 N*E[R2]=10.78
+s=0.02 seed=8 Ne_het=5952 N*E[R2]=11.58
+s=0.05 seed=8 Ne_het=367 N*E[R2]=81.55
+s=0.1 seed=8 Ne_het=91 N*E[R2]=96.34
+s=0 seed=9 Ne_het=11172 N*E[R2]=10.38
+s=0.02 seed=9 Ne_het=7537 N*E[R2]=12.87
+s=0.05 seed=9 Ne_het=387 N*E[R2]=82.30
+s=0.1 seed=9 Ne_het=106 N*E[R2]=108.76
+s=0 seed=10 Ne_het=10864 N*E[R2]=10.61
+s=0.02 seed=10 Ne_het=7747 N*E[R2]=14.31
+s=0.05 seed=10 Ne_het=273 N*E[R2]=126.59
+s=0.1 seed=10 Ne_het=62 N*E[R2]=59.40
+s=0 seed=11 Ne_het=9383 N*E[R2]=11.55
+s=0.02 seed=11 Ne_het=7670 N*E[R2]=14.53
+s=0.05 seed=11 Ne_het=167 N*E[R2]=100.26
+s=0.1 seed=11 Ne_het=148 N*E[R2]=110.72
+s=0 seed=12 Ne_het=6538 N*E[R2]=10.59
+s=0.02 seed=12 Ne_het=6956 N*E[R2]=13.85
+s=0.05 seed=12 Ne_het=288 N*E[R2]=146.43
+s=0.1 seed=12 Ne_het=140 N*E[R2]=93.89
+s=0 seed=13 Ne_het=11309 N*E[R2]=10.22
+s=0.02 seed=13 Ne_het=6380 N*E[R2]=14.15
+s=0.05 seed=13 Ne_het=229 N*E[R2]=97.37
+s=0.1 seed=13 Ne_het=59 N*E[R2]=79.42
+s=0 seed=14 Ne_het=9174 N*E[R2]=11.48
+s=0.02 seed=14 Ne_het=5743 N*E[R2]=18.01
+s=0.05 seed=14 Ne_het=166 N*E[R2]=135.60
+s=0.1 seed=14 Ne_het=104 N*E[R2]=65.12
+s=0 seed=15 Ne_het=18075 N*E[R2]=11.06
+s=0.02 seed=15 Ne_het=7830 N*E[R2]=20.50
+s=0.1 seed=15 Ne_het=129 N*E[R2]=114.33
+s=0.05 seed=15 Ne_het=120 N*E[R2]=111.89
+s=0 seed=16 Ne_het=9015 N*E[R2]=10.57
+s=0.02 seed=16 Ne_het=5796 N*E[R2]=12.19
+s=0.1 seed=16 Ne_het=68 N*E[R2]=93.97
+s=0.05 seed=16 Ne_het=168 N*E[R2]=73.59
+s=0 seed=17 Ne_het=20657 N*E[R2]=10.62
+s=0.02 seed=17 Ne_het=8780 N*E[R2]=11.20
+s=0.05 seed=17 Ne_het=513 N*E[R2]=42.90
+s=0.1 seed=17 Ne_het=91 N*E[R2]=124.50
+s=0 seed=18 Ne_het=7473 N*E[R2]=10.91
+s=0.02 seed=18 Ne_het=5880 N*E[R2]=13.66
+s=0.05 seed=18 Ne_het=549 N*E[R2]=82.49
+s=0.1 seed=18 Ne_het=127 N*E[R2]=94.15
+s=0 seed=19 Ne_het=12381 N*E[R2]=10.13
+s=0.02 seed=19 Ne_het=9488 N*E[R2]=11.53
+s=0.1 seed=19 Ne_het=50 N*E[R2]=111.69
+s=0.05 seed=19 Ne_het=196 N*E[R2]=70.42
+
+summary (mean +- s.e. over seeds)
+s     Ne_het          N*E[R2] sim       N*E[R2] Eq.floor(Ne=N)
+0        11329 +-   822     10.70 +-  0.11      10.74
+0.02      7603 +-   428     13.90 +-  0.54      10.74
+0.05       265 +-    28     96.98 +-  7.38      10.74
+0.1         95 +-     6     96.80 +-  3.61      10.74
+s=0: pibar at t=5,10,20,50,100: 0.098, 0.099, 0.099, 0.100, 0.100; RMS R at t=0,5,10,20,50,100,400: 0.0609, 0.0505, 0.0443, 0.0372, 0.0331, 0.0326, 0.0334
+s=0.02: pibar at t=5,10,20,50,100: 0.125, 0.150, 0.189, 0.260, 0.294; RMS R at t=0,5,10,20,50,100,400: 0.0609, 0.0578, 0.0557, 0.0502, 0.0433, 0.0396, 0.0378
+s=0.05: pibar at t=5,10,20,50,100: 0.171, 0.246, 0.381, 0.625, 0.765; RMS R at t=0,5,10,20,50,100,400: 0.0609, 0.0659, 0.0684, 0.0647, 0.0656, 0.0912, 0.0934
+s=0.1: pibar at t=5,10,20,50,100: 0.263, 0.444, 0.728, 0.944, 0.986; RMS R at t=0,5,10,20,50,100,400: 0.0608, 0.0789, 0.0802, 0.0583, 0.1057, 0.1448, 0.1029
